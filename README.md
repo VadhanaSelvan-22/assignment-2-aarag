@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/o0rBqHob)
 1. Identify and explain the best design strategy to find the closest pair of airports in a set of airports based on their latitude and longitude.
 2. Identify and explain the best design strategy to find the median of two sorted arrays of different sizes.
 3.Identify and explain the best design strategy to schedule airline flights to minimize the total fuel cost.
